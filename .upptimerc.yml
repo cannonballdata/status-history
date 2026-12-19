@@ -1,31 +1,44 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Independent uptime history for Cannonball (cannonballdata.com): checked from GitHub-hosted runners, outside our servers.
+owner: cannonballdata
+repo: status-history
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://cannonballdata.com
+  - name: App
+    # Readiness: 503 only when a required dependency fails.
+    url: https://app.cannonballdata.com/healthz?ready=1
+  - name: API
+    # The Lookup API's no-key coverage call: answers only when the API can read its data.
+    url: https://app.cannonballdata.com/api/v1/demo/coverage
+    maxResponseTime: 10000
+
+# Plain words, no emoji, in the README summary and commit messages.
+commitPrefixStatusUp: "[up]"
+commitPrefixStatusDown: "[down]"
+commitPrefixStatusDegraded: "[degraded]"
+skipTopicsUpdate: false
+skipHomepageUpdate: false
+
+i18n:
+  up: "Up"
+  down: "Down"
+  degraded: "Degraded"
+  allSystemsOperational: "All systems operational"
+  degradedPerformance: "Degraded performance"
+  partialOutage: "Partial outage"
+  completeOutage: "Complete outage"
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /status-history
+  logoUrl: https://cannonballdata.com/icon.svg
+  name: Cannonball status history
+  introTitle: "Cannonball: independent uptime history"
+  introMessage: "The website, the app and the API, checked every 5 minutes from GitHub's servers, outside ours. Each retailer's daily read is on [cannonballdata.com/status](https://cannonballdata.com/status)."
   navbar:
     - title: Status
       href: /
+    - title: cannonballdata.com
+      href: https://cannonballdata.com
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
