@@ -17,8 +17,9 @@ sites:
 commitPrefixStatusUp: "[up]"
 commitPrefixStatusDown: "[down]"
 commitPrefixStatusDegraded: "[degraded]"
-skipTopicsUpdate: false
-skipHomepageUpdate: false
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+skipDescriptionUpdate: true
 
 i18n:
   up: "Up"
