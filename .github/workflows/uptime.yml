@@ -15,6 +15,7 @@
 
 
 name: Uptime CI
+# Every 5 minutes on GitHub-hosted runners (cannonballdata/status-history).
 on:
   schedule:
     - cron: "*/5 * * * *"
