@@ -34,8 +34,8 @@ status-website:
   baseUrl: /status-history
   logoUrl: https://cannonballdata.com/icon.svg
   name: Cannonball status history
-  introTitle: "Cannonball: independent uptime history"
-  introMessage: "The website, the app and the API, checked every 5 minutes from GitHub's servers, outside ours. Each retailer's daily read is on [cannonballdata.com/status](https://cannonballdata.com/status)."
+  introTitle: "Cannonball status"
+  introMessage: ""
   navbar:
     - title: Status
       href: /
